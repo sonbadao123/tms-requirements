@@ -29,6 +29,6 @@
 - Mỗi PR (Pull Request) phải mention ít nhất 1 issue.
 
 ### Liên kết nhanh
-- [Kanban Board](https://github.com/OWNER/tms-requirements/projects/1)
-- [Issue Templates](https://github.com/OWNER/tms-requirements/issues/new/choose)
-- [Traceability Matrix (Wiki)](https://github.com/OWNER/tms-requirements/wiki/Traceability)
+- [Kanban Board](https://github.com/sonbadao123/tms-requirements/projects/1)
+- [Issue Templates](https://github.com/sonbadao123/tms-requirements/issues/new/choose)
+- [Traceability Matrix (Wiki)](https://github.com/sonbadao123/tms-requirements/wiki/Traceability)
